@@ -1,1 +1,1 @@
-Contents coming
+In this section I documented my journey of learning database, covering the concepts, and practical knowledge I gain along the way. Each topic is broken down into simple explanations and examples to make learning easier.
