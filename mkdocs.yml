@@ -52,6 +52,7 @@ nav :
     - Data structure Overview: Data-Structure/ds-main-page.md
   - Database:
     - Database Overview: Database/database-main-page.md
+    - Normalization: Database/normalization.md
   - OOP:
     - OOP Overview: oop/oop-main-page.md
     - OOP Fundamentals: oop/oop-fundamentals.md
